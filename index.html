@@ -3,225 +3,235 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Interest Value Group LLC</title>
-  <meta name="description" content="Interest Value Group LLC is a Wyoming holding and operating company managing software, consumer mobile applications, digital publishing, and commercial services." />
-  <style>
-    :root {
-      --bg: #f7f5f0;
-      --surface: #ffffff;
-      --ink: #16181d;
-      --muted: #525866;
-      --accent: #1d3557;
-      --line: #e4e0d8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-    }
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--line);
-      padding: 20px 24px;
-    }
-    .wrap {
-      max-width: 960px;
-      margin: 0 auto;
-    }
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    .brand {
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: 0.02em;
-      color: var(--ink);
-      text-decoration: none;
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 0.95rem;
-    }
-    nav a:hover { color: var(--ink); }
-    .hero {
-      padding: 72px 24px 56px;
-      border-bottom: 1px solid var(--line);
-    }
-    .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      font-size: 0.78rem;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-    h1 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.15;
-      margin: 0 0 18px;
-      font-weight: 700;
-    }
-    .lead {
-      font-size: 1.12rem;
-      color: var(--muted);
-      max-width: 680px;
-      margin: 0;
-    }
-    section {
-      padding: 56px 24px;
-      border-bottom: 1px solid var(--line);
-    }
-    h2 {
-      font-size: 1.45rem;
-      margin: 0 0 20px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 22px;
-    }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.05rem;
-      color: var(--accent);
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-    .card a {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-    .info-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-    }
-    .label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-    .val {
-      font-size: 1rem;
-      font-weight: 500;
-      margin-bottom: 14px;
-    }
-    footer {
-      padding: 32px 24px;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-    .legal p {
-      color: var(--muted);
-      font-size: 0.92rem;
-      max-width: 780px;
-    }
-  </style>
+  <title>Interest Value Group LLC | Software, Digital Products, and Operating Companies</title>
+  <meta name="description" content="Interest Value Group LLC is a Wyoming limited liability company that develops consumer software and iOS applications, operates Northfield Civic Systems and Northfield Sourcing, and publishes original illustrated books and digital media." />
+  <meta name="theme-color" content="#0b1a30" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Interest Value Group LLC" />
+  <meta property="og:title" content="Interest Value Group LLC | Software, Digital Products, and Operating Companies" />
+  <meta property="og:description" content="Interest Value Group LLC is a Wyoming limited liability company that develops consumer software and iOS applications, operates Northfield Civic Systems and Northfield Sourcing, and publishes original illustrated books and digital media." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#">Interest Value Group LLC</a>
-      <nav>
-        <a href="#divisions">Divisions</a>
-        <a href="#contact">Contact</a>
-        <a href="#privacy">Privacy</a>
-        <a href="#terms">Terms</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="topbar">
+    <div class="wrap">
+      <span class="topbar-left">Interest Value Group LLC &middot; Wyoming Limited Liability Company</span>
+      <span><a href="tel:+13072642957">(307) 264-2957</a><span class="sep">|</span><a href="mailto:contact@interestvaluegroup.com">contact@interestvaluegroup.com</a></span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Interest Value Group LLC home">
+        <img src="logo.svg" alt="" width="46" height="46" />
+        <span class="brand-text">
+          <span class="brand-name">Interest Value Group</span>
+          <span class="brand-sub">Limited Liability Company</span>
+        </span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu" />
+      <label class="nav-btn" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="divisions.html">Divisions</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a class="nav-cta" href="contact.html">Get in Touch</a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <div class="hero">
-      <div class="wrap">
-        <div class="eyebrow">Wyoming Holding &amp; Operating Company</div>
-        <h1>Interest Value Group LLC</h1>
-        <p class="lead">Interest Value Group LLC develops consumer software and iOS applications, operates public-sector web and procurement divisions, and publishes original digital media.</p>
-      </div>
-    </div>
-
-    <section id="divisions">
-      <div class="wrap">
-        <h2>Operating Divisions &amp; Ventures</h2>
-        <div class="grid">
-          <div class="card">
-            <h3>Consumer Mobile Apps</h3>
-            <p>Designing and shipping consumer iOS applications and interactive digital products, including Haulpop, an upcoming virtual try-on and wardrobe app.</p>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Wyoming Holding &amp; Operating Company</p>
+          <h1>Building software, civic technology, and enduring <em>digital businesses</em>.</h1>
+          <p class="lead">Interest Value Group LLC develops consumer software and iOS mobile applications, delivers public-sector websites and civic software through Northfield Civic Systems, fulfills commercial and government supply through Northfield Sourcing, and publishes original illustrated books and digital media.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="divisions.html">Explore Our Divisions</a>
+            <a class="btn btn-outline" href="contact.html">Contact the Company</a>
           </div>
-          <div class="card">
+        </div>
+        <aside class="hero-panel" aria-label="Corporate snapshot">
+          <h2>Corporate Snapshot</h2>
+          <dl>
+            <div><dt>Legal Entity</dt><dd>Interest Value Group LLC</dd></div>
+            <div><dt>Jurisdiction</dt><dd>State of Wyoming, USA</dd></div>
+            <div><dt>Registered Office</dt><dd>Sheridan, Wyoming</dd></div>
+            <div><dt>Structure</dt><dd>Privately Held, Member-Managed LLC</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat"><span class="k">Software</span><span class="v">Consumer iOS applications and digital product engineering</span></div>
+          <div class="stat"><span class="k">Civic</span><span class="v">Accessible municipal websites, portals, and civic software</span></div>
+          <div class="stat"><span class="k">Supply</span><span class="v">Commercial procurement and government supply fulfillment</span></div>
+          <div class="stat"><span class="k">Publishing</span><span class="v">Original illustrated children's books and digital media</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow" style="color: var(--emerald);">Company Overview</p>
+          <h2>One company, four focused operating divisions.</h2>
+        </div>
+        <div>
+          <p>Interest Value Group LLC is a privately held Wyoming limited liability company operating as a privately held, member-managed holding company. The company brings together software development, public-sector digital services, commercial supply, and publishing under a single accountable legal entity.</p>
+          <p>Each division operates with a clear mandate and its own brand where that serves customers best. Northfield Civic Systems serves municipalities, special districts, libraries, and public agencies. Northfield Sourcing serves commercial buyers and government procurement offices. Our software and publishing work reaches consumers directly through mobile app stores and book retailers.</p>
+          <p><a class="btn btn-line" href="about.html">Learn About the Company</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="divisions">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Operating Divisions</p>
+          <h2>Where we work</h2>
+          <p>Our divisions share a common standard: careful design, dependable delivery, and direct accountability to the people we serve.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg></div>
+            <h3>Consumer Software &amp; Mobile Applications</h3>
+            <p>Design, engineering, and publication of consumer iOS applications and practical digital utilities, built with privacy and ease of use in mind.</p>
+            <a class="card-link" href="divisions.html#software">Division details &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8"/><path d="M3 20h18"/></svg></div>
             <h3>Northfield Civic Systems</h3>
-            <p>Public-sector web design, accessibility, and municipal software studio. <a href="https://civic.northfieldsourcing.com">civic.northfieldsourcing.com</a></p>
-          </div>
-          <div class="card">
+            <p>Public-sector web design, ADA-accessible municipal portals, and civic software for towns, districts, libraries, and agencies.</p>
+            <a class="card-link" href="divisions.html#civic">Division details &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></div>
             <h3>Northfield Sourcing</h3>
-            <p>Commercial supply and procurement division serving government agencies and private organizations across the United States.</p>
-          </div>
-          <div class="card">
-            <h3>Digital Publishing</h3>
-            <p>Original illustrated children's books and independent digital media titles.</p>
-          </div>
+            <p>Commercial procurement and government supply fulfillment, coordinating suppliers, logistics, and delivery for public and private buyers.</p>
+            <a class="card-link" href="divisions.html#sourcing">Division details &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/><path d="M8 7.5h8"/></svg></div>
+            <h3>Publishing &amp; Digital Media</h3>
+            <p>Original illustrated children's books and digital content created for families, educators, and young readers.</p>
+            <a class="card-link" href="divisions.html#publishing">Division details &rarr;</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="wrap">
-        <h2>Corporate Information &amp; Contact</h2>
-        <div class="info-grid">
-          <div class="card">
-            <div class="label">Legal Entity</div>
-            <div class="val">Interest Value Group LLC (Wyoming LLC)</div>
-            <div class="label">Headquarters</div>
-            <div class="val">30 N Gould St Ste N<br />Sheridan, WY 82801, United States</div>
-          </div>
-          <div class="card">
-            <div class="label">Phone</div>
-            <div class="val">(307) 264-2957</div>
-            <div class="label">Email</div>
-            <div class="val"><a href="mailto:donald@northfieldsourcing.com">donald@northfieldsourcing.com</a></div>
-          </div>
+    <section class="section" id="mission">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow" style="color: var(--emerald);">Our Mission</p>
+          <h2>Useful products, delivered with integrity.</h2>
+        </div>
+        <div>
+          <p>Our mission is to build and operate businesses that create practical value: software that is simple and respectful of user privacy, public websites that every resident can use, supply relationships that deliver what was promised, and books that families enjoy reading together.</p>
+          <ul class="check-list">
+            <li><strong>Clarity.</strong> Plain language, transparent terms, and honest descriptions of what we offer.</li>
+            <li><strong>Accessibility.</strong> Digital experiences designed so that people of all abilities can use them.</li>
+            <li><strong>Privacy.</strong> Collecting only what is needed and never selling personal information.</li>
+            <li><strong>Accountability.</strong> A single legal entity and a named principal responsible for every commitment.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section id="privacy" class="legal">
-      <div class="wrap">
-        <h2>Privacy Policy</h2>
-        <p>Interest Value Group LLC respects your privacy. This corporate website does not sell personal information or use third-party advertising trackers. Information submitted by email or through direct business inquiries is used solely to respond to your request and conduct business communications. For privacy requests, contact donald@northfieldsourcing.com.</p>
+    <section class="section section-white" id="profile">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow" style="color: var(--emerald);">Corporate Profile</p>
+          <h2>Registered and accountable in Wyoming.</h2>
+          <p class="muted">Interest Value Group LLC maintains its registered office in Sheridan, Wyoming, and conducts business with customers, agencies, and partners across the United States.</p>
+          <p><a class="btn btn-line" href="about.html#entity">View Legal Entity Details</a></p>
+        </div>
+        <div>
+          <table class="profile">
+            <tbody>
+              <tr><th scope="row">Legal Name</th><td>Interest Value Group LLC</td></tr>
+              <tr><th scope="row">Entity Type</th><td>Limited Liability Company</td></tr>
+              <tr><th scope="row">State of Formation</th><td>Wyoming, United States</td></tr>
+              <tr><th scope="row">Governance</th><td>Privately Held, Member-Managed</td></tr>
+              <tr><th scope="row">Registered Office</th><td>30 N Gould St Ste N, Sheridan, WY 82801-6317</td></tr>
+              <tr><th scope="row">Telephone</th><td><a href="tel:+13072642957">(307) 264-2957</a></td></tr>
+              <tr><th scope="row">Corporate Email</th><td><a href="mailto:contact@interestvaluegroup.com">contact@interestvaluegroup.com</a></td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
-    <section id="terms" class="legal">
+    <section class="cta-band">
       <div class="wrap">
-        <h2>Terms of Use</h2>
-        <p>All content on this website is provided by Interest Value Group LLC for general corporate information. Product names, trademarks, and original materials remain the property of Interest Value Group LLC and its operating divisions.</p>
+        <div>
+          <h2>Start a conversation with Interest Value Group.</h2>
+          <p>For corporate inquiries, partnership discussions, public-sector projects, supply requests, or software support, our team responds by email and phone.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="contact.html">Contact Us</a>
+          <a class="btn btn-outline" href="support.html">App Support</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="wrap">
-      &copy; 2026 Interest Value Group LLC. All rights reserved. Sheridan, Wyoming.
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="logo.svg" alt="" width="44" height="44" />
+            <span>Interest Value Group LLC</span>
+          </div>
+          <p>A Wyoming limited liability company developing consumer software and mobile applications, operating public-sector digital and commercial supply divisions, and publishing original illustrated books and digital media.</p>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="divisions.html">Operating Divisions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Support &amp; Legal</h2>
+          <ul>
+            <li><a href="support.html">Software &amp; App Support</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="https://civic.northfieldsourcing.com">Northfield Civic Systems</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Registered Office</h2>
+          <address>
+            30 N Gould St Ste N<br />
+            Sheridan, WY 82801-6317<br />
+            United States<br />
+            <a href="tel:+13072642957">(307) 264-2957</a><br />
+            <a href="mailto:contact@interestvaluegroup.com">contact@interestvaluegroup.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Interest Value Group LLC. All rights reserved.</span>
+        <span>Sheridan, Wyoming &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></span>
+      </div>
     </div>
   </footer>
 </body>
